@@ -13,6 +13,7 @@ Syötekenttien välillä liikutaan tab-näppäimellä. 'NR' -valinta joissain sy
 'Tee raportti' -napista voi tallentaa tekstimuotoisen raportin. Raportti käyttää raporttipohjaa, joka on ohjelman omassa hakemistossa. Tekstiraportin pohja on text_templates.py.
 
 ## Raporttipohjan muokkaus
+Raporttipohjassa muuttujien nimet ovat {}-merkkien sisällä, esim. {AntropPituus} on potilaan pituus. Raporttipohja on jaettu #-merkeillä osioihin. Jos osion sisällä on muuttujia, osio tulostetaan vain, mikäli jokin muuttujista on mitattu. 
 
 ## Ohjelman asentaminen
 Ohjelma on helpointa asentaa käyttäen git-versionhallintajärjestelmää. Kun git on asennettu, ohjelman voi asentaa komennolla:
