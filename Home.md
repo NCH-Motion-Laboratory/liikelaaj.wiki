@@ -6,6 +6,14 @@ Ohjelmaa käytetään liikelaajuus- ja voimamittausten syöttämiseen ja raportt
 ## Ohjelman käyttö
 Syötekenttien välillä liikutaan tab-näppäimellä. 'NR' -valinta joissain syötteissä tarkoittaa 'Normaalin rajoissa'.
 
+## Datan tallentaminen
+'Tallenna' -nappi tallentaa mittausdatan JSON-formaatissa (JavaScript Object Notation). Näitä tiedostoja voi lukea myös tekstieditorilla (esim. Notepad), tosin luettavuus ei ole kovin hyvä. JSON-tiedostoja voi myös ladata takaisin ohjelmaan. 
+
+## Raportin teko
+'Tee raportti' -napista voi tallentaa tekstimuotoisen raportin. Raportti käyttää raporttipohjaa, joka on ohjelman omassa hakemistossa. Tekstiraportin pohja on text_templates.py.
+
+## Raporttipohjan muokkaus
+
 ## Ohjelman asentaminen
 Ohjelma on helpointa asentaa käyttäen git-versionhallintajärjestelmää. Kun git on asennettu, ohjelman voi asentaa komennolla:
 
