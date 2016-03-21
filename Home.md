@@ -26,6 +26,8 @@ Ohjelma on helpointa asentaa käyttäen git-versionhallintajärjestelmää. Kun 
 
 Vaihtoehtoisesti ohjelman voi hakea esim. zip-pakettina osoitteesta: https://github.com/jjnurminen/liikelaaj
 
+Ohjelma ajetaan komennolla 'python liikelaajuus.py'. Ohjelmalle voi tehdä myös pikakuvakkeen. Tällöin sen voi suorittaa myös pythonw.exe -tulkkia käyttäen, jolloin ohjelmalle ei avata erillistä tekstikonsolia.
+
 ## Tekniset vaatimukset
 Ohjelma on tehty Python 2.7 -ohjelmointikielellä ja Qt 4.8 -käyttöliittymäkirjastolla. Esim. Anaconda-jakelupaketilla ohjelma toimii suoraan (https://www.continuum.io/downloads). Ohjelma toimii sekä Windows- että Linux-käyttöjärjestelmissä.
 
