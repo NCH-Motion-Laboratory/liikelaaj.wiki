@@ -11,13 +11,19 @@ Data kannattaa säännöllisesti tallentaa myös potilaskohtaiseen tiedostoon 'T
 ## Dataformaatti
 Ohjelma tallentaa mittausdatan tekstimuotoisessa JSON-formaatissa (JavaScript Object Notation). Näitä tiedostoja voi lukea myös tekstieditorilla (esim. Notepad), tosin luettavuus ei ole kovin hyvä. JSON-muodossa tallennettuja tiedostoja voi ladata takaisin ohjelmaan. 
 
-## Raportin teko
-'Tee raportti' -napista voi tallentaa tekstimuotoisen raportin syötetyn mittausdatan perusteella. Raportti käyttää raporttipohjaa, joka on ohjelman omassa hakemistossa. Tekstiraportin pohja on text_templates.py (ks. kohta 'muokkaus' alla).
+## Raporttein teko
+Syötetyn mittausdatan perusteella voi tehdä tekstimuotoisia tai Excel-raportteja. Raportit käyttävät raporttipohjia, jotka on ohjelman omassa hakemistossa (ks. kohta 'muokkaus' alla).
 Raportteja ei voi ladata takaisin ohjelmaan. Jos haluat tehdä uuden raportin, lataa ensin mittausdata JSON-tiedostosta ja valitse sitten 'Tee raportti'.
 
-## Raporttipohjan muokkaus
-Raporttipohjassa muuttujien nimet ovat {}-merkkien sisällä, esim. {AntropPituus} on potilaan pituus. Raporttipohja on jaettu #-merkeillä osioihin. Jos osion sisällä on muuttujia, osio tulostetaan vain, mikäli jokin muuttujista on mitattu. 
+## Tekstiraporttipohjan muokkaus
+Tekstiraportin pohja on tiedostossa `text_templates.py`. Raporttipohjassa muuttujien nimet ovat {}-merkkien sisällä, esim. {AntropPituus} on potilaan pituus. Raporttipohja on jaettu #-merkeillä osioihin. Jos osion sisällä on muuttujia, osio tulostetaan vain, mikäli jokin muuttujista on mitattu. Jos osion sisällä ei ole muuttujia, se tulostetaan sellaisenaan.
+
 Jos muokkaat raporttipohjaa, informoi ohjelman ylläpitäjää, jotta muutokset tallennetaan versionhallintajärjestelmään.
+
+## Excel-raporttipohjan muokkaus
+Excel-raporttipohja on nimeltään `rom_excel_template.xls`. Raporttipohjan pitää olla tallennettu perinteisessä xls-formaatissa (ei .xlsx), koska xlrd-kirjasto ei osaa lukea muotoilutietoja .xlsx -tiedostoista.
+
+Raporttipohjan soluissa voi olla viittauksia muuttujiiin, esim {AntropPaino} samalla tavalla kuin tekstiraportissa. Raportointitoiminto korvaa nämä vastaavilla muuttujien arvoilla.
 
 ## Ohjelman asentaminen
 Ohjelma on helpointa asentaa käyttäen git-versionhallintajärjestelmää. Kun git on asennettu, ohjelman voi asentaa komennolla:
