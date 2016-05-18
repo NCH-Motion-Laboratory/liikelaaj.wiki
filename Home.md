@@ -29,8 +29,11 @@ Vaihtoehtoisesti ohjelman voi hakea esim. zip-pakettina osoitteesta: https://git
 Ohjelma ajetaan komennolla 'python liikelaajuus.py'. Ohjelmalle voi tehdä myös pikakuvakkeen. Tällöin sen voi suorittaa myös pythonw.exe -tulkkia käyttäen, jolloin ohjelmalle ei avata erillistä tekstikonsolia.
 
 ## Tekniset vaatimukset
-Ohjelma on tehty Python 2.7 -ohjelmointikielellä ja Qt 4.8 -käyttöliittymäkirjastolla. Esim. Anaconda-jakelupaketilla ohjelma toimii suoraan (https://www.continuum.io/downloads). Ohjelma toimii sekä Windows- että Linux-käyttöjärjestelmissä.
+Ohjelma on tehty Python 2.7 -ohjelmointikielellä ja Qt 4.8 -käyttöliittymäkirjastolla. Esim. Anaconda-jakelupaketilla ohjelma toimii suoraan (https://www.continuum.io/downloads). Excel-raporttien kirjoittaminen vaatii xlutils-kirjastoa, joka ei tule vakiona Anaconda-paketin mukana. Asenna se komennolla `pip install xlutils`.
 
+Ohjelman mukana tulee testejä, jotka on kirjoitettu nose2:lle. Testit voi ajaa kirjoittamalla `nose2` ohjelman hakemistossa. Nose2 pitää asentaa komennolla `pip install nose2`.
+
+Ohjelma toimii sekä Windows- että Linux-käyttöjärjestelmissä.
 
 
 
