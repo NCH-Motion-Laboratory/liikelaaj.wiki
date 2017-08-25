@@ -4,9 +4,9 @@
 Ohjelmaa käytetään liikelaajuus- ja voimamittausten syöttämiseen ja raporttien tekoon.
 
 ## Ohjelman käyttö
-Mittausdataa voi syöttää näppäimistöllä. Syötekenttien välillä voi liikkua hiirellä tai tab-näppäimellä. 'NR' -valinta joissain syötteissä tarkoittaa 'Normaalin rajoissa'.
+Syötekenttien välillä voi liikkua hiirellä tai tab-näppäimellä. 'NR' -valinta joissain syötteissä tarkoittaa 'Normaalin rajoissa'.
 Ohjelma tallentaa jatkuvasti syötettyjä tietoja varmennustiedostoon /Temp -hakemiston alle. Jos ohjelma kaatuu tai kone sammuu, seuraavalla käynnistyksellä sen pitäisi löytää ja palauttaa varmennustiedosto.
-Data kannattaa säännöllisesti tallentaa myös potilaskohtaiseen tiedostoon 'Tallenna' -napista.
+Data kannattaa mahdollisimman aikaisin tallentaa myös potilaskohtaiseen tiedostoon 'Tallenna' -napista.
 
 ## Dataformaatti
 Ohjelma tallentaa mittausdatan tekstimuotoisessa JSON-formaatissa (JavaScript Object Notation). Näitä tiedostoja voi lukea myös tekstieditorilla (esim. Notepad), tosin luettavuus ei ole kovin hyvä. JSON-muodossa tallennettuja tiedostoja voi ladata takaisin ohjelmaan. 
@@ -21,7 +21,7 @@ Tekstiraportin pohja on tiedostossa `text_templates.py`. Raporttipohjassa muuttu
 Jos muokkaat raporttipohjaa, informoi ohjelman ylläpitäjää, jotta muutokset tallennetaan versionhallintajärjestelmään.
 
 ## Excel-raporttipohjan muokkaus
-Excel-raporttipohja on nimeltään `rom_excel_template.xls`. Raporttipohjan pitää olla tallennettu perinteisessä xls-formaatissa (ei .xlsx), koska xlrd-kirjasto ei osaa lukea muotoilutietoja .xlsx -tiedostoista.
+Excel-raporttipohja on nimeltään `rom_excel_template.xls`. Raporttipohjan pitää olla tallennettu perinteisessä xls-formaatissa (ei .xlsx), koska ohjelman käyttämä kirjasto ei osaa lukea muotoilutietoja .xlsx -tiedostoista.
 
 Raporttipohjan soluissa voi olla viittauksia muuttujiiin, esim {AntropPaino} samalla tavalla kuin tekstiraportissa. Raportointitoiminto korvaa nämä vastaavilla muuttujien arvoilla.
 
@@ -32,7 +32,7 @@ Ohjelma on helpointa asentaa käyttäen git-versionhallintajärjestelmää. Kun 
 
 Vaihtoehtoisesti ohjelman voi hakea esim. zip-pakettina osoitteesta: https://github.com/jjnurminen/liikelaaj
 
-Ohjelma ajetaan komennolla 'python liikelaajuus.py'. Ohjelmalle voi tehdä myös pikakuvakkeen. Tällöin sen voi suorittaa myös pythonw.exe -tulkkia käyttäen, jolloin ohjelmalle ei avata erillistä tekstikonsolia.
+Ohjelma ajetaan komennolla 'python liikelaajuus.py'. Ohjelmalle voi tehdä pikakuvakkeen. Tällöin sen voi suorittaa pythonw.exe -tulkkia käyttäen, jolloin ohjelmalle ei avata erillistä tekstikonsolia.
 
 ## Tekniset vaatimukset
 Ohjelma on tehty Python 2.7 -ohjelmointikielellä ja Qt 5 -käyttöliittymäkirjastolla. Esim. Anaconda-jakelupaketilla ohjelma toimii suoraan (https://www.continuum.io/downloads). Excel-raporttien kirjoittaminen vaatii xlutils-kirjastoa, joka ei tule vakiona Anaconda-paketin mukana. Asenna se komennolla `pip install xlutils`.
