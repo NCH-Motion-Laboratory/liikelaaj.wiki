@@ -9,7 +9,9 @@ Ohjelma tallentaa jatkuvasti syötettyjä tietoja varmennustiedostoon /Temp -hak
 Data kannattaa mahdollisimman aikaisin tallentaa myös potilaskohtaiseen tiedostoon 'Tallenna' -napista.
 
 ## Dataformaatti
-Ohjelma tallentaa mittausdatan tekstimuotoisessa JSON-formaatissa (JavaScript Object Notation). Näitä tiedostoja voi lukea myös tekstieditorilla (esim. Notepad), tosin luettavuus ei ole kovin hyvä. JSON-muodossa tallennettuja tiedostoja voi ladata takaisin ohjelmaan. 
+Ohjelma tallentaa mittausdatan tekstimuotoisessa JSON-formaatissa (JavaScript Object Notation). Näitä tiedostoja voi lukea myös tekstieditorilla (esim. Notepad), tosin luettavuus ei ole kovin hyvä. JSON-muodossa tallennettuja tiedostoja voi ladata takaisin ohjelmaan.
+
+Huom! Ohjelma tuottaa UTF-8 -koodattuja JSON-tiedostoja, joten jos tiedostoja muokataan tekstieditorilla, sen pitää osata käsitellä UTF-8:aa asianmukaisesti (esim. Notepad ei välttämättä osaa).
 
 ## Raporttien teko
 Syötetyn mittausdatan perusteella voi tehdä tekstimuotoisia tai Excel-raportteja. Raportit käyttävät raporttipohjia, jotka ovat ohjelman omassa hakemistossa (ks. kohta 'muokkaus' alla).
