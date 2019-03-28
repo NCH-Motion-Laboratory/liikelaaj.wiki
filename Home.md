@@ -36,11 +36,6 @@ Vaihtoehtoisesti ohjelman voi hakea esim. zip-pakettina osoitteesta: https://git
 
 Ohjelma ajetaan komennolla 'python liikelaajuus.py'. Ohjelmalle voi tehdä pikakuvakkeen. Tällöin sen voi suorittaa pythonw.exe -tulkkia käyttäen, jolloin ohjelmalle ei avata erillistä tekstikonsolia.
 
-## Tekniset vaatimukset
-Ohjelma on tehty Python 2.7 -ohjelmointikielellä ja Qt 5 -käyttöliittymäkirjastolla. Esim. Anaconda-jakelupaketilla ohjelma toimii suoraan (https://www.continuum.io/downloads). Excel-raporttien kirjoittaminen vaatii xlutils-kirjastoa, joka ei tule vakiona Anaconda-paketin mukana. Asenna se komennolla `pip install xlutils`.
-
-Ohjelma toimii sekä Windows- että Linux-käyttöjärjestelmissä.
-
 
 
 
